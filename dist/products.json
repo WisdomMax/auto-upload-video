@@ -1278,5 +1278,15 @@
     "coupang_url": "https://link.coupang.com/re/AFFSDP?lptag=AF1047126&pageKey=9126717719&itemId=26850522223&vendorItemId=93820347062&traceid=V0-153-ee784956e073ec36&clickBeacon=92b049d0-e83a-11f1-838a-c7636c8872ca%7E3&requestid=20261125040929144323479476&token=31850C%7CMIXED&pt=1&slot=1",
     "short_url": "https://link.coupang.com/re/AFFSDP?lptag=AF1047126&pageKey=9126717719&itemId=26850522223&vendorItemId=93820347062&traceid=V0-153-ee784956e073ec36&clickBeacon=92b049d0-e83a-11f1-838a-c7636c8872ca%7E3&requestid=20261125040929144323479476&token=31850C%7CMIXED&pt=1&slot=1",
     "thumbnail_url": "/static/thumbnails/T00128.webp"
+  },
+  {
+    "id": 195,
+    "product_no": 129,
+    "product_code": "T00129",
+    "title": "708090 여성면 후드 웨이스트라인 중롱 퀼트 면패딩 코트",
+    "description": "포근한 면 소재감과 촘촘한 퀼팅 누빔이 어우러져 늦가을부터 한겨울까지 가볍고 따뜻하게 입기 좋은 후드 일체형 중롱 면패딩 코트입니다. 허리선(웨이스트라인)을 은은하게 잡아주는 입체 실루엣 덕분에 패딩 특유의 부해 보이는 느낌을 덜어주고, 엉덩이와 허벅지를 안정감 있게 덮어주는 중롱 기장으로 뱃살과 군살을 자연스럽게 커버해 줍니다. 후드 디테일로 목과 뒷머리까지 찬바람을 막아주어 외출과 산책, 모임 룩으로 두루 활용하기 좋습니다.",
+    "coupang_url": "https://link.coupang.com/re/AFFSDP?lptag=AF1047126&pageKey=9780865908&itemId=29281577084&vendorItemId=96410516564&traceid=V0-153-1c1bc2dc9dcc47d9&requestid=20261129040159994133647516&token=31850C%7CGM&pt=0&slot=3",
+    "short_url": "https://link.coupang.com/re/AFFSDP?lptag=AF1047126&pageKey=9780865908&itemId=29281577084&vendorItemId=96410516564&traceid=V0-153-1c1bc2dc9dcc47d9&requestid=20261129040159994133647516&token=31850C%7CGM&pt=0&slot=3",
+    "thumbnail_url": "/static/thumbnails/T00129.webp"
   }
 ]
